@@ -1,0 +1,881 @@
+.navbar.bg-primary {
+  background: linear-gradient(90deg, #0A2647 30%, #0EA925 100%) ;
+}
+
+
+.navbar.bg-primary .nav-link,
+.navbar.bg-primary .navbar-brand {
+  color: rgb(255, 255, 255);
+  
+}
+
+.navbar.bg-primary .nav-link:hover {
+  color: rgb(255, 255, 255) ;
+}
+
+
+.carousel-item {
+  height: 85vh; 
+  min-height: 500px;
+  position: relative;
+}
+
+
+.carousel-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+.btn-warning {
+  background-color: white ;
+  color: black ;
+  border-color: white ;
+}
+
+
+.navbar-nav {
+  display: flex;
+  gap: 20px; 
+  align-items: center;
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+}
+
+
+.btn-group {
+  display: flex;
+  gap: 15px; 
+  justify-content: center;
+}
+
+
+.carousel-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center; 
+}
+
+
+.overlay-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: rgb(0, 0, 0);
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+ .sub, .info-row, .info-row-tiempo {
+  background-color: rgba(178, 178, 178, 0.548);
+  padding: 8px 15px;
+  border-radius: 8px;
+  display: inline-block;
+  color: #000; 
+  font-weight: 500;
+}
+
+
+.carousel-control-prev,
+.carousel-control-next {
+  z-index: 20 ;
+}
+
+
+@media (max-width: 768px) {
+
+
+  .overlay-text h1 {
+    font-size: 1.6rem;
+  }
+
+
+  .overlay-text .sub,
+  .overlay-text .info-row span {
+    font-size: 0.9rem;
+  }
+
+  
+  .btn-group {
+    flex-direction: column;
+  }
+
+  .btn-group a {
+    width: 100%;
+    text-align: center;
+    padding: 10px;
+    font-size: 1rem;
+  }
+}
+
+
+#carouselExampleIndicators,
+#carouselExampleIndicators .carousel-inner,
+#carouselExampleIndicators .carousel-item {
+  height: 100vh; 
+}
+
+
+#carouselExampleIndicators .carousel-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;    
+  object-position: center; 
+}
+
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  padding: 20px 0;
+  max-width: 1600px;
+  margin: 0 auto;
+  border-radius: 0px;
+}
+
+/* ---------------------- SECCIÓN HISTORIA ---------------------- */
+
+.historia-section {
+
+  padding: 0 0;
+}
+
+.history-box {
+  width: 100%;
+  max-width: 1500px;
+  padding: 15px;
+  margin: 0 auto;      
+  border-radius: 0px;
+  box-shadow: none;
+}
+
+
+.history-title {
+  font-weight: bold;
+  color: #0A2647;
+  -webkit-text-stroke: 1px #000000;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+
+.history-box p {
+  text-align: justify;
+  font-size: 17px;
+  color: #000;
+}
+
+
+/* ---------------------- TARJETAS DE RIVALIDADES ---------------------- */
+
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 150px;
+  justify-content: center;
+  padding: 0px 0px  43px ;
+  max-width: 1600px;  
+  margin: 0 auto;
+}
+
+.card {
+  width: 18rem;
+  border: 8px solid #FFFFFF;
+  border-radius: 20px;
+}
+
+
+#fondo-historia {
+  background-image: url(Imagenes/fondo-historia.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+}
+/* ---------------------- MEJORES SEDES ---------------------- */
+.sedes-section {
+
+  padding: 0 0;
+  
+}
+
+
+.sedes-box {
+  width: 100%;
+  max-width: 1500px;
+  padding: 15px;
+  margin: 0 auto;       
+  border-radius: 0px;
+  box-shadow: none;
+}
+
+
+.sedes-title {
+  font-weight: bold;
+  color: #0A2647;
+  -webkit-text-stroke: 1px #000000;
+  text-align: center;
+  margin-bottom: 2px;
+  
+}
+
+
+.sedes-box p {
+  text-align: justify;
+  font-size: 17px;
+  color: #000;
+  text-align: center;
+
+}
+
+/* ---------------------- TARJETAS DE MEJORES SEDES ---------------------- */
+
+
+.cards-sedes-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 150px;
+  justify-content: center;
+  padding: 0px 0px  43px ;
+  max-width: 1600px;  
+  margin: 0 auto;
+  
+}
+
+.card {
+  background-color: #E6E6E6; 
+}
+
+.card-sedes {
+  width: 18rem;
+  
+}
+
+
+#fondo-sedes {
+  background-image: url(Imagenes/fondo-sedes.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+
+/* ---------------------- MEJORES PARTIDOS ---------------------- */
+.partidos-section {
+   
+  padding: 0 0;
+}
+
+
+.partidos-box {
+  width: 100%;
+  max-width: 1500px;
+
+  padding: 15px;
+  margin: 0 auto;      
+  border-radius: 0px;
+  box-shadow: none;
+}
+
+
+.partidos-box p {
+  text-align: justify;
+  font-size: 17px;
+  color: #000;
+  text-align: center;
+
+}
+
+/* ---------------------- TARJETAS DE MEJORES PARTIDOS ---------------------- */
+
+
+
+.cards-partidos-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 150px;
+  justify-content: center;
+  padding: 0px 0px  43px ;
+  max-width: 1600px;  
+  margin: 0 auto;
+}
+
+.card-partidos {
+  width: 18rem;
+}
+
+#fondo-partidos {
+  background-image: url(Imagenes/fondo-partidos.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+
+/* ---------------------- MEJORES ENTRADAS ---------------------- */
+.entradas-section {
+  
+  padding: 0 0;
+}
+
+
+.entradas-box {
+  width: 100%;
+  max-width: 1500px;
+  padding: 15px;
+  margin: 0 auto;       
+  border-radius: 0px;
+  box-shadow: none;
+}
+
+
+.entradas-title {
+  font-weight: bold;
+  color: #0A2647;
+  -webkit-text-stroke: 1px #000000;
+  text-align: center;
+  margin-bottom: 2px;
+  
+}
+
+
+.entradas-box p {
+  text-align: justify;
+  font-size: 17px;
+  color: #000;
+  text-align: center;
+}
+
+
+
+/* ---------------------- TARJETAS DE MEJORES ENTRADAS ---------------------- */
+
+
+
+.cards-entradas-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 50px;
+  justify-content: center;
+  padding: 0px 0px  43px ;
+  max-width: 1600px;  
+  margin: 0 auto;
+}
+
+.card-entradas {
+  width: 18rem;
+}
+
+#fondo-entradas {
+  background-image: url(Imagenes/fondo-entradas.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* ---------------------- CONFIGURACIONES BOTONES DE TARJETAS ---------------------- */
+
+.btn.btn-primary.btn-sm {
+  background-color: #ffffff ;
+  color: #000 ; 
+  border-color: #000 ; 
+
+}
+
+
+/* ---------------------- MEJORES NOTICIAS ---------------------- */
+.noticias-section {
+
+  padding: 0 0;
+}
+
+
+.noticias-box {
+  width: 100%;
+  max-width: 1500px;
+  padding: 15px;
+  margin: 0 auto;       
+  border-radius: 0px;
+  box-shadow: none;
+}
+
+
+.noticias-title {
+  font-weight: bold;
+  color: #0A2647;
+  -webkit-text-stroke: 1px #000000;
+  text-align: center;
+  margin-bottom: 2px;
+}
+
+
+.noticias-box p {
+  text-align: justify;
+  font-size: 17px;
+  color: #000;
+  text-align: center;
+}
+
+/* ---------------------- TARJETAS DE MEJORES NOTICIAS ---------------------- */
+
+
+
+.cards-noticias-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 50px;
+  justify-content: center;
+  padding: 0px 0px  43px ;
+  max-width: 1600px;  
+  margin: 0 auto;
+}
+
+.card-noticias {
+  width: 18rem;
+}
+
+#fondo-noticias {
+  background-image: url(Imagenes/fondo-noticias.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* ---------------------- CONTACTO ---------------------- */
+
+.contacto-section {
+  padding: 0 0;
+  position: relative;
+}
+
+
+
+.contacto-box {
+  width: 100%;
+  max-width: 1500px;
+  padding: 15px;
+  margin: 0 auto;       
+  border-radius: 0px;
+  box-shadow: none;
+}
+
+
+.contacto-title {
+  font-weight: bold;
+  color: #0A2647;
+  -webkit-text-stroke: 1px #000000;
+  text-align: center;
+  margin-bottom: 2px;
+}
+
+
+.contacto-box p {
+  text-align: justify;
+  font-size: 17px;
+  color: #000;
+  text-align: center;
+}
+
+/* ---------------------- CONTACTO ---------------------- */
+
+.cards-contacto-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 150px;
+  justify-content: center;
+  padding: 0px 0px  43px ;
+  max-width: 1600px;  
+  margin: 0 auto;
+}
+
+.card-contacto {
+  width: 18rem;
+}
+
+#fondo-contacto {
+  background-image: url(Imagenes/fondo-contacto.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+
+
+
+
+#modalEnviado .btn-success {
+  background-color: #4213CE;
+  border: none;
+}
+
+#modalEnviado .btn-success:hover {
+  background-color: #4213CE;
+  
+}
+
+
+
+
+
+
+.card-body {
+  padding-bottom: 5px;
+  padding-top: 5px;
+}
+
+
+
+
+/* Footer*/
+
+.footer-custom {
+    background: linear-gradient(90deg, #0A2647 30%, #0EA925 100%) ;
+    color: white; 
+}
+
+.footer-logo img {
+    max-width: 150px;
+    height: auto;
+   
+}
+
+.footer-social-icon {
+
+    transition: transform 0.3s ease; 
+ 
+}
+
+
+
+.footer-custom .custom-hr {
+    border-top: 1px solid rgba(255, 255, 255, 0.5); 
+    width: 60%; 
+}
+
+.footer-custom .custom-input-group .form-control {
+    background-color: rgba(255, 255, 255, 0.2); 
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    color: white; 
+}
+
+.footer-custom .custom-input-group .form-control::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.footer-custom .custom-input-group .btn-primary {
+    background-color: #0033A0; 
+    border-color: #0033A0;
+    color: white;
+}
+
+.footer-custom .custom-input-group .btn-primary:hover {
+    background-color: #0EA925;
+    border-color: #0EA925;
+}
+
+.footer-custom .list-unstyled a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-custom .list-unstyled a:hover {
+    color: #0033A0; 
+}
+
+
+@media (max-width: 767.98px) {
+    .footer-logo,
+    .footer-custom .col-md-4,
+    .footer-custom .col-md-3 {
+        text-align: center ;
+    }
+
+    .footer-custom .d-flex.justify-content-center.gap-3.mb-4 {
+        justify-content: center ; 
+    }
+
+    .custom-hr {
+        width: 80% ;
+    }
+
+}
+
+.text-uppercase.font-weight-bold {
+   
+  color: #034C2E; 
+
+}
+.gmail {
+
+color: #FFFFFF;
+}
+
+.footer-categorias ul {
+    list-style: none;        
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;  
+    align-items: center;      
+    gap: 10px;              
+    text-align: center;     
+}
+
+.footer-categorias ul li a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-categorias ul li a:hover {
+    color: #0033A0; 
+}
+
+
+
+
+
+.navbar {
+    position: relative;
+    z-index: 9999;
+}
+
+
+.boton-deslizar {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: 40px;
+    z-index: 9999;     
+}
+
+.boton-deslizar a {
+    color: white;
+}
+
+.overlay-text {
+    position: absolute;
+    z-index: 9999;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    z-index: 5;   
+}
+
+
+
+@media (max-width: 768px) {
+  .carousel-control-prev,
+  .carousel-control-next {
+    top: 55% ; 
+  }
+}
+
+
+
+
+
+.boton-deslizar {
+  position: absolute;  
+  top: 15px;          
+  right: 15px;       
+  z-index: 999; 
+  
+}
+
+
+.boton-deslizar a {
+  text-decoration: none;
+}
+
+
+.boton-deslizar i {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #0EA925;
+  color: white;
+  border-radius: 50%;
+  font-size: 44px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.3s ease;
+  
+}
+
+.boton-deslizar i:hover {
+  background-color: #4213CE;
+  transform: scale(1.1);
+  
+}
+
+@media (max-width: 768px) {
+  .boton-deslizar {
+    top: 10px;
+    right: 10px;
+  }
+  .boton-deslizar i {
+    width: 40px;
+    height: 40px;
+    font-size: 44px;
+  }
+}
+
+
+.navbar-brand .logo {
+    max-height: 55px; 
+    width: auto;
+    border: 3px solid #D9D9D9;
+    border-radius: 90px;   
+    background-color: #D9D9D9;
+    }
+
+
+.navbar .container {
+    padding-left: 0;  
+    padding-right: -40;
+}
+
+
+.navbar {
+    padding-top: 0rem;
+    padding-bottom: 0rem;
+    min-height: 60px; 
+}
+
+
+.navbar .navbar-nav .nav-link {
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+
+    
+}
+
+
+.btn-conocer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 186px;
+  padding: 5px 8px;
+  font-size: 20px;
+  font-weight: bold;
+  background: white;
+
+  border: 2px solid #000;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+ 
+}
+
+.icono-flecha {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #4213CE;
+  border: 2px solid black;
+}
+
+.centrar-boton-flecha {
+  display: flex;
+  justify-content: center;
+
+}
+
+
+.card-link {
+  display: flex;
+  justify-content: center;
+   color:  #4213CE;
+  -webkit-text-stroke: 1px #4213CE;
+  
+}
+
+
+.boton-centro {
+  display: flex;
+  justify-content: center;
+}
+
+
+.card-title  {
+
+  display: flex;
+  justify-content: center;
+}
+
+.card-text{
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
+
+
+.card-img-top{
+  border-radius: 20px;
+  width: 270px;
+  height: 180px;
+  object-fit: cover;
+}
+
+
+
+.boton-deslizar-arriba {
+    position: absolute;  
+    bottom: 10px;        
+    right: 10px;         
+    z-index: 9999;
+}
+
+.boton-deslizar-arriba a {
+    text-decoration: none;
+    color: white;
+}
+
+
+
+.boton-deslizar-arriba i {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #0EA925;
+    border-radius: 50%;
+    font-size: 45px;
+    transition: 0.3s ease;
+}
+
+.boton-deslizar-arriba i:hover {
+    background: #4213CE;
+    transform: scale(1.1);
+}
+
+
+
+.modal {
+  backdrop-filter: blur(2px);
+}
+
+.modal-dialog {
+  margin: 0 auto;
+}
